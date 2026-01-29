@@ -1,0 +1,38 @@
+Functions of Operating System
+
+To make the computer system convenient to use in an efficient manner.
+
+To provide users a convenient interface to use the computer system by hiding the details of the hardware resources from the users.
+
+To act as an intermediary between the hardware and its users, making it easier for the users to access and use other resources.
+
+To manage the resources of a computer system and provide efficient and fair sharing of resources among users and programs.
+
+To keep track of who is using which resource, granting resource requests, and mediating conflicting requests from different programs and users.
+
+Characteristics of Operating System
+
+Processor Management − Allocates the processor (CPU) to a process and deallocates the processor when it is no longer required.
+
+Memory Management − Keeps track of the primary memory, i.e. what part of it is in use by whom, what part is not in use, etc. and allocates the memory when a process or program requests.
+
+Device Management − Keeps track of all the devices. This is also called I/O controller that decides which process gets the device, when, and for how much time.
+
+Security − Prevents unauthorized access to programs and data by means of passwords and other similar techniques.
+
+Job Accounting − Keeps track of time and resources used by various jobs and/or users.
+
+Control Over System Performance − Records delays between the request for a service and from the system.
+
+Interaction with the Operators − Interaction may take place via the console of the computer in the form of instructions. The Operating System acknowledges the same, does the corresponding action, and informs the operation by a display screen.
+
+Error-detecting Aids − Production of dumps, traces, error messages, and other debugging and error-detecting methods.
+
+Coordination Between Other Software and Users − Coordination and assignment of compilers, interpreters, assemblers, and other software to the various users of the computer systems.
+
+Program execution. The system must be able to load a program into memory and to run that program. The program must be able to end its execution, either normally or abnormally.
+
+I/O operations : A running program may require I/O, which may involve a ﬁle or an I/O device. For speciﬁc devices, special functions may be desired (such as
+recording to a CD or DVD drive or blanking a display screen).
+
+File-system manipulation : programs need to read and write ﬁles and directories. They also need to create and delete them by name, search for a given ﬁle, and list ﬁle information. Finally, some operating systems include permissions management to allow or deny access to ﬁles or directories based on ﬁle ownership.

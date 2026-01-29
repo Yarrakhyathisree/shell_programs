@@ -1,0 +1,5 @@
+echo "*********"
+# Section 2: Time and Date
+echo "*********"
+# Section 3: Who is logged on
+who

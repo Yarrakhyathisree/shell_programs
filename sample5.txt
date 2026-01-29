@@ -1,0 +1,20 @@
+Functions of Operating System
+To make the computer system convenient to use in an efficient manner.
+To provide users a convenient interface to use the computer system by hiding the details of the hardware resources from the users.
+To act as an intermediary between the hardware and its users,making it easier for the users to access and use other resources.
+To manage the resources of a computer system and provide efficient and fair sharing of resources among users and programs.
+To keep track of who is using which resource, granting resource requests, and mediating conflicting requests from different programs and users.
+Characteristics of Operating System
+Processor Management − Allocates the processor (CPU) to a process and deallocates the processor when it is no longer required.
+Memory Management − Keeps track of the primary memory, i.e. what part of it is in use by whom, what part is not in use, etc. and allocates the memory when a 
+
+
+
+
+
+
+
+or abnormally (indicating error).
+I/O operations : A running program may require I/O, which may involve a ﬁle or an I/O device. For speciﬁc devices, special functions may be desired (such asrecording to a CD or DVD drive). 
+File-system manipulation : programs need to read and write ﬁles and directories. They also need to create and delete them by name, search for a given ﬁle, and list ﬁle information.
+Communications : one process needs to exchange information with another process. 

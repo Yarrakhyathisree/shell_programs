@@ -1,0 +1,6 @@
+echo "Username: $(whoami)"
+
+echo "Current Date and Time: $(date)"
+
+echo "Currently Logged On Users:"
+echo "*********"
